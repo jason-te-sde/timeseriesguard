@@ -15,6 +15,9 @@ schema may change between minor versions.
 
 ### Changed
 
+- The README is shorter. The opening description, the protocol and leakage-guard sections, the
+  provenance of every number and the list of what the suite does not cover moved, unchanged, to
+  `docs/results.md`. The generated results block stays in the README.
 - Runtime dependencies: newer patch and minor releases of pandas, fastapi and pydantic. Dependabot
   moves them weekly; the versions a release ships are the ones in its `uv.lock`.
 - Base image: a newer `python:3.11-slim` build, pinned by digest in the `Dockerfile`.
